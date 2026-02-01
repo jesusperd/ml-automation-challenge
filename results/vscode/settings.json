@@ -1,5 +1,15 @@
 {
+    "robot.python.executable": "${workspaceFolder}/venv/bin/python",
+    "robot.language-server.python": "${workspaceFolder}/venv/bin/python",
+    "robot.pythonpath": [
+        "${workspaceFolder}/resources"
+    ],
     "robot.run.args": [
-        "--outputdir", "results"
+        "-d", 
+        "results"
+    ],
+    "robot.language-server.args": [
+        "-d", 
+        "results"
     ]
 }

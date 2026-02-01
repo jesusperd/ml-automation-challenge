@@ -26,8 +26,13 @@ cd <NOMBRE_DE_TU_CARPETA>
 
 Para garantizar la integridad del sistema, se recomienda ejecutar todos los tests en secuencia. Esto permite observar el flujo completo desde las validaciones globales hasta la lógica compleja de filtrado.
 
-### 1. Ejecución estándar
-Abre tu terminal en la raíz del proyecto y ejecuta:
 
-```bash
-robot -d results tests/mercadolibre_test.robot
+## 🚀 Ejecución de Pruebas
+
+Para asegurar el orden y la generación de evidencias, todas las ejecuciones deben usar el directorio de resultados:
+
+### 1. Ejecutar toda la suite:
+
+# robot -d results tests/mercadolibre_test.robot
+
+# robot -d results -t "Test 1: Ruta Especifica Construccion" tests/mercadolibre_test.robot
